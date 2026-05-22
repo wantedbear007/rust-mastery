@@ -1,0 +1,16 @@
+[package]
+name = "file-indexer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "File indexer: walk directory, hash files, store metadata, search"
+
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+notify.workspace = true
+sha2.workspace = true

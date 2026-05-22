@@ -1,0 +1,6 @@
+[package]
+name = "intermediate-lifetimes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust lifetimes: lifetime annotations, elision, struct lifetimes, 'static"

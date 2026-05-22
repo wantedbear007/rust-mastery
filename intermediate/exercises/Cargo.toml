@@ -1,0 +1,6 @@
+[package]
+name = "intermediate-exercises"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Intermediate exercises collection with tests"

@@ -1,0 +1,6 @@
+[package]
+name = "advanced-pinning"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust pinning: Pin<P>, self-referential structs, pin projection, async pinning"

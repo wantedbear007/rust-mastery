@@ -1,0 +1,6 @@
+[package]
+name = "beginner-slices"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust slices: &str, &[T], string slices, array slices"

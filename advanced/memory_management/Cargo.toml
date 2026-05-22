@@ -1,0 +1,6 @@
+[package]
+name = "advanced-memory-management"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust memory: allocators, arenas, custom allocators, memory mapping, reuse"

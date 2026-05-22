@@ -1,0 +1,16 @@
+[package]
+name = "mini-redis"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Redis-like in-memory store: tokio, RESP protocol, key-value, TTL, commands"
+
+
+[dependencies]
+tokio.workspace = true
+bytes.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+dashmap.workspace = true
+chrono.workspace = true

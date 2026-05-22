@@ -1,0 +1,16 @@
+[package]
+name = "advanced-database"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust database: SQLite, connection pooling, migrations, async queries"
+
+
+[dependencies]
+tokio.workspace = true
+sqlx.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true

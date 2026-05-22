@@ -1,0 +1,16 @@
+[package]
+name = "worker-pool"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Worker pool: thread pool, job scheduling, graceful shutdown, backpressure"
+
+
+[dependencies]
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+rand.workspace = true

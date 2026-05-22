@@ -1,0 +1,11 @@
+[package]
+name = "advanced-async-traits"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Async traits: async fn in traits, trait objects, dynamic dispatch, patterns"
+
+
+[dependencies]
+tokio.workspace = true
+anyhow.workspace = true

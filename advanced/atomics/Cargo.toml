@@ -1,0 +1,6 @@
+[package]
+name = "advanced-atomics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust atomics: AtomicBool, AtomicUsize, ordering, memory barriers, lock-free"

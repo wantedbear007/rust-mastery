@@ -1,0 +1,6 @@
+[package]
+name = "advanced-threading"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust threading: std::thread, scope threads, Send, Sync, thread pools"

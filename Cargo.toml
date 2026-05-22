@@ -1,0 +1,108 @@
+[workspace]
+resolver = "2"
+members = [
+    # Beginner modules
+    "beginner/variables",
+    "beginner/ownership",
+    "beginner/borrowing",
+    "beginner/slices",
+    "beginner/strings",
+    "beginner/vectors",
+    "beginner/structs",
+    "beginner/enums",
+    "beginner/pattern_matching",
+    "beginner/collections",
+    "beginner/modules",
+    "beginner/error_handling",
+    "beginner/exercises",
+
+    # Intermediate modules
+    "intermediate/traits",
+    "intermediate/generics",
+    "intermediate/lifetimes",
+    "intermediate/smart_pointers",
+    "intermediate/iterators",
+    "intermediate/closures",
+    "intermediate/testing",
+    "intermediate/macros",
+    "intermediate/unsafe_rust",
+    "intermediate/ffi_intro",
+    "intermediate/exercises",
+
+    # Advanced modules
+    "advanced/async_tokio",
+    "advanced/threading",
+    "advanced/channels",
+    "advanced/arc_mutex",
+    "advanced/atomics",
+    "advanced/networking",
+    "advanced/tcp_server",
+    "advanced/websocket",
+    "advanced/web_server",
+    "advanced/serialization",
+    "advanced/database",
+    "advanced/memory_management",
+    "advanced/pinning",
+    "advanced/async_traits",
+    "advanced/proc_macros",
+    "advanced/exercises",
+
+    # Projects
+    "projects/cli_todo_app",
+    "projects/tcp_chat_server",
+    "projects/task_manager_api",
+    "projects/websocket_chat",
+    "projects/auth_service",
+    "projects/file_indexer",
+    "projects/mini_redis",
+    "projects/worker_pool",
+    "projects/rate_limiter",
+    "projects/job_queue",
+    "projects/distributed_cache",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+axum = "0.8"
+tower = "0.5"
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+tracing-appender = "0.2"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", features = ["serde"] }
+rand = "0.8"
+bytes = "1"
+tokio-tungstenite = "0.24"
+futures-util = "0.3"
+hyper = { version = "1", features = ["full"] }
+http-body-util = "0.1"
+jsonwebtoken = "9"
+bcrypt = "0.16"
+sqlx = { version = "0.8", features = ["runtime-tokio", "sqlite"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+notify = "7"
+criterion = { version = "0.5", features = ["html_reports"] }
+tempfile = "3"
+clap = { version = "4", features = ["derive"] }
+dashmap = "6"
+crossbeam = "0.8"
+parking_lot = "0.12"
+lazy_static = "1"
+itertools = "0.13"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+debug = true
+lto = true
+codegen-units = 1

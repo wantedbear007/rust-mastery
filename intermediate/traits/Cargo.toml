@@ -1,0 +1,6 @@
+[package]
+name = "intermediate-traits"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust traits: defining, implementing, trait bounds, associated types, supertraits"

@@ -1,0 +1,10 @@
+[package]
+name = "intermediate-iterators"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust iterators: Iterator trait, adapters, consumers, custom iterators"
+
+
+[dependencies]
+itertools.workspace = true

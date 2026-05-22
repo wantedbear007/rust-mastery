@@ -1,0 +1,6 @@
+[package]
+name = "beginner-vectors"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust vectors: Vec<T>, dynamic arrays, memory management"

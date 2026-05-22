@@ -1,0 +1,6 @@
+[package]
+name = "beginner-modules"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust modules: mod, pub, use, module hierarchy, visibility"

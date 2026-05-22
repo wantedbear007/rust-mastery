@@ -1,0 +1,19 @@
+[package]
+name = "job-queue"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Job queue: tokio, producer-consumer, retries, persistence, scheduling"
+
+
+[dependencies]
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+anyhow.workspace = true
+thiserror.workspace = true
+rand.workspace = true

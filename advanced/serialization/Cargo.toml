@@ -1,0 +1,11 @@
+[package]
+name = "advanced-serialization"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust serialization: serde, custom ser/de, JSON, binary formats, versioning"
+
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,6 @@
+[package]
+name = "intermediate-unsafe-rust"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust unsafe: raw pointers, unsafe functions, FFI, safety invariants"

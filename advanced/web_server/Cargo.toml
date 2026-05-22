@@ -1,0 +1,18 @@
+[package]
+name = "advanced-web-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Web server with Axum: routing, middleware, state, extractors, responses"
+
+
+[dependencies]
+axum.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+tower.workspace = true
+tower-http.workspace = true
+anyhow.workspace = true

@@ -1,0 +1,11 @@
+[package]
+name = "advanced-channels"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust channels: std::sync::mpsc, crossbeam, tokio channels, pattern matching"
+
+
+[dependencies]
+tokio.workspace = true
+crossbeam.workspace = true

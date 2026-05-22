@@ -1,0 +1,6 @@
+[package]
+name = "beginner-pattern-matching"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust pattern matching: match, if let, while let, destructuring"

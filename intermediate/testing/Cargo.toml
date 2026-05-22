@@ -1,0 +1,10 @@
+[package]
+name = "intermediate-testing"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust testing: unit tests, integration tests, doc tests, property-based testing"
+
+
+[dependencies]
+tempfile.workspace = true

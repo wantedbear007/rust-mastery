@@ -1,0 +1,6 @@
+[package]
+name = "beginner-enums"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust enums: Option, Result, custom enums, data-carrying variants"

@@ -1,0 +1,10 @@
+[package]
+name = "advanced-proc-macros"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Procedural macros: derive macros, attribute macros, function-like macros, token streams"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

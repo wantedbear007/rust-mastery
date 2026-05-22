@@ -1,0 +1,6 @@
+[package]
+name = "beginner-ownership"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust ownership model: moves, clones, copy types, stack vs heap"

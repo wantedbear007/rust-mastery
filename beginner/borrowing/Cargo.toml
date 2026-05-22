@@ -1,0 +1,6 @@
+[package]
+name = "beginner-borrowing"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust borrowing and references: shared & exclusive references, borrow checker"

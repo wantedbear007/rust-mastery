@@ -1,0 +1,6 @@
+[package]
+name = "intermediate-ffi-intro"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust FFI: extern blocks, calling C from Rust, ABI, linking"

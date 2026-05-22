@@ -1,0 +1,18 @@
+[package]
+name = "distributed-cache"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Distributed cache: consistent hashing, replication, gossip protocol, sharding"
+
+
+[dependencies]
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+bytes.workspace = true
+dashmap.workspace = true
+uuid.workspace = true

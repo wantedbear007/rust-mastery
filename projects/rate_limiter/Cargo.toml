@@ -1,0 +1,16 @@
+[package]
+name = "rate-limiter"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rate limiter: token bucket, sliding window, concurrent, Axum middleware"
+
+
+[dependencies]
+axum.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+dashmap.workspace = true
+chrono.workspace = true

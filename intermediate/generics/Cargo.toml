@@ -1,0 +1,6 @@
+[package]
+name = "intermediate-generics"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust generics: generic functions, structs, enums, methods, monomorphization"

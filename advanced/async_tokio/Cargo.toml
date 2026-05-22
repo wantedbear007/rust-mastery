@@ -1,0 +1,12 @@
+[package]
+name = "advanced-async-tokio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Async Rust with Tokio: async/await, tasks, spawn, select!, join!, pinning"
+
+
+[dependencies]
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

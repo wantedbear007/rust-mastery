@@ -1,0 +1,6 @@
+[package]
+name = "intermediate-closures"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust closures: Fn, FnMut, FnOnce, capturing, moving, functional patterns"

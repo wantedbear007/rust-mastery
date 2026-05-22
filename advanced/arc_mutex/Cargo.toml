@@ -1,0 +1,11 @@
+[package]
+name = "advanced-arc-mutex"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust Arc and Mutex: shared-state concurrency, poisoning, parking_lot, RwLock"
+
+
+[dependencies]
+parking_lot.workspace = true
+dashmap.workspace = true

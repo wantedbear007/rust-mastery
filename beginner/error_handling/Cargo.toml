@@ -1,0 +1,10 @@
+[package]
+name = "beginner-error-handling"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Rust error handling: Result, Option, ?, anyhow, thiserror"
+
+[dependencies]
+anyhow.workspace = true
+thiserror.workspace = true
